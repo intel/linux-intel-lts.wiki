@@ -1,6 +1,6 @@
 Welcome to the linux-intel-lts wiki!
 
-The linux-intel-lts kernel tree is a production or vendor tree that contains enabling for Intel CPU's that may be up-streamed in a newer kernel version. It contains both the 4.9 and 4.14 kernels under separate branches.
+The linux-intel-lts kernel tree is a reference tree that contains enabling for Intel CPU's that may be up-streamed in a newer kernel version. It contains both the 4.9 and 4.14 kernels under separate branches.
 
 The structure of the tree will be as follows (these branches are to be non-rebasing):
 * master -- mirror of Linus's kernel.org mainline kernel. 
